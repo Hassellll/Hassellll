@@ -13,7 +13,7 @@ I am a very curious and disciplined high school junior from Guatemala who loves 
 
   | Website | Programming |
 | --------------------------- | ------------- |
-| <img src="/> <img src=""/>  |   <img src="https://www.google.com/imgres?q=visual%20studio%20code&imgurl=https%3A%2F%2Fimages-eds-ssl.xboxlive.com%2Fimage%3Furl%3D4rt9.lXDC4H_93laV1_eHHFT949fUipzkiFOBH3fAiZZUCdYojwUyX2aTonS1aIwMrx6NUIsHfUHSLzjGJFxxj7kCzMIlSC20SNjaJf9GmESvWFqgy6FNrwzWSIu2lzePyWSz8zg09RAX43OFexidzEE3_7l3auaKk4w9ktJdqg-%26format%3Dsource&imgrefurl=https%3A%2F%2Fapps.microsoft.com%2Fdetail%2Fxp9khm4bk9fz7q%3Fhl%3Des-ES%26gl%3DBD&docid=aBD1ZtU1iaLA4M&tbnid=M5He8xkSvkBLMM&vet=12ahUKEwjC66yC_b-YAxVnL9AFHZ3HI38QnPAOegQIQBAA..i&w=1080&h=1080&hcb=2&ved=2ahUKEwjC66yC_b-YAxVnL9AFHZ3HI38QnPAOegQIQBAA"/> |
+| <img src="https://github.com/tandpfun/skill-icons/blob/main/.github/example-dark.png#gh-dark-mode-only"/> <img src=""/>  |   <img src=""/> |
 
 </div>
 
