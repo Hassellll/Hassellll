@@ -11,7 +11,7 @@ I am a very curious and disciplined high school junior from Guatemala who loves 
 
   | Website | Programming |
 | ------------- | ------------- |
-| <img src="https://skillicons.dev/icons?i=,css,py"/> |   <img src="https://share.google/UvHqfWAQqGqbVktAg"/>  |   <img src="https://skillicons.dev/icons?i=vscode,github"/> |
+| <img src="https://skillicons.dev/icons?i=,css,py"/>  |   <img src="https://skillicons.dev/icons?i=vscode,github"/> |
 
 </div>
 
