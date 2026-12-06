@@ -1,5 +1,5 @@
 <h1 align="center">Hiii , I'm Hassel</h1>
- <h3 align="center"> <img height="200" src="https://i.pinimg.com/originals/2d/79/a2/2d79a22c6a7902c41866fe4badebe98e.gif"></h3>
+ <h3 align="center"> <img height="250" src="https://i.pinimg.com/originals/2d/79/a2/2d79a22c6a7902c41866fe4badebe98e.gif"></h3>
 <h3 align="center">A passionate Python and Ml developer from Guatemala</h3>
 
 
