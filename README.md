@@ -1,4 +1,4 @@
-<h1 align="center">Hiii , I'm Hassel       <img height="150" src="https://i.pinimg.com/originals/45/36/f4/4536f4855519cc389c9a4a219f43d481.gif"></h1>
+<h1 align="center">Hiii , I'm Hassel       <img height="150" src=https://i.pinimg.com/736x/6e/bc/91/6ebc910cea6857e27071d0e9faeb0360.jpg"></h1>
 <h3 align="center">A passionate Python and Ml developer from Guatemala</h3>
 
 I am a very curious and disciplined high school junior from Guatemala who loves learning new things and coding increasingly complex things. I learned Python at the age of 15 and set my sights on new horizons, such as taking ML courses and creating prediction and classification models. I am completely passionate about technology and especially AI. I would like to master each of its branches and create visionary projects such as computer vision models that help humans in different areas of industry, as well as create holograms with AI. It sounds ambitious, but humans have achieved so many “impossible” feats that have proven to us that being a visionary is being a madman who still creates wonders. 
