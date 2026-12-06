@@ -6,11 +6,10 @@ I am a very curious and disciplined high school junior from Guatemala who loves 
 
 
   I’m currently working on my **Full ML Course**
-
   I’m currently learning **Computer vision and circuits with arduino**
 
   | Website | Programming |
-| ------------- | ------------- |
+| --------------------------- | ------------- |
 | <img src="https://skillicons.dev/icons?i=,css,py"/> <img src="https://es.wikipedia.org/wiki/HTML"/>  |   <img src="https://skillicons.dev/icons?i=vscode,github"/> |
 
 </div>
