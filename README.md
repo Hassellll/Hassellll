@@ -29,7 +29,10 @@ I am a very curious and disciplined high school junior from Guatemala who loves 
 ## Currently Learning :beginner:
 
 - **Data Science**
-- **Machine Learning
+- **Machine Learning**
 - **Computer vision**
 - **Streamlit**
 - **Langchain**
+- **Arduino**
+- **Unity**
+- **SQLite**
