@@ -21,7 +21,7 @@ I am a very curious and disciplined high school junior from Guatemala who loves 
 <h2 align="center">🛠️ Development Tools</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=vscode" />
+  <img src="https://skillicons.dev/icons?i=vscode,arduino" />
 </p>
 
 </div>
