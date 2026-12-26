@@ -23,7 +23,6 @@ I am a very curious and disciplined high school junior from Guatemala who loves 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=vscode,arduino,colab" />
 </p>
-
 </div>
 
 ## Currently Learning :beginner:
