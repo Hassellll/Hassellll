@@ -15,7 +15,7 @@ I am a very curious and disciplined high school junior from Guatemala who loves 
 <h2 align="center">💻 Programming Languages</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,html,js" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,html,js,java" />
 </p>
 
 <h2 align="center">🛠️ Development Tools</h2>
